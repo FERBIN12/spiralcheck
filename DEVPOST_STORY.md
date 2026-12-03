@@ -46,4 +46,4 @@ Validating against synthetic ground truth first made every later change safe: a 
 ## Links
 - Live app: https://ferbin12.github.io/spiralcheck/
 - Code (MIT): https://github.com/FERBIN12/spiralcheck
-- Demo video: https://youtu.be/B67WwUBICbU (captions only, no voice; mouse drawings in the video are scripted by the recorder, not a patient)
+- Demo video: https://youtu.be/1ZSVd7SXZa8 (captions only, no voice; mouse drawings in the video are scripted by the recorder, not a patient)

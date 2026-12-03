@@ -79,7 +79,7 @@ Libraries and tools:
 - Python's built-in `http.server` (optional) to serve the files locally.
 - Playwright with headless Chromium was used to capture `docs/screenshot.png` and to record the demo video (`tools/record_demo.py`, `tools/build_video.py`); it is not part of the app.
 
-Demo video (captions only): https://youtu.be/B67WwUBICbU
+Demo video (captions only): https://youtu.be/1ZSVd7SXZa8
 
 ## Disclaimer
 
